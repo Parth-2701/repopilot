@@ -1,0 +1,11 @@
+.env
+.env.local
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+node_modules/
+.next/
+
+*.md
+!README.md
